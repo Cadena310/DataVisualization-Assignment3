@@ -24,6 +24,8 @@ a3_cadena = FileAttachment("A3_Cadena.png").image()
 
 ![Tableau chart of Chicago traffic crashes, 2024-2025](files/6a6b99b944cd66ba683b77948725f3fa4ccc119fc76efa9faa023ad4d2c431b79ca3b487939cc3c8f9b112acbf0c5bb76306af3296f8dca45adb8d20bbd32571.png)
 
+*Part 1 - Tableau stacked bar chart of crashes per month by crash type*
+
 ### Part 2 - Observable Plot
 **Goal:** recreate the stacked monthly chart in Plot, with a legend and readable axes.
 
@@ -74,6 +76,8 @@ Plot.plot({
 ```
 
 ![Observable Plot stacked bar chart of crashes by month and type](images/observable-plot.png)
+
+*Part 2 - Observable Plot stacked bar chart of crashes per month by crash type*
 
 ### Part 3 - D3
 **Goal:** build the chart from scratch in D3 with scales, axes and `<rect>`s. I built the version that shows total crashes per month.
@@ -137,6 +141,8 @@ crashesByMonth = [...crashesMonthType.entries()].map(d => ({
 ```
 
 ![D3 bar chart of total crashes per month](images/d3-bar-chart.png)
+
+*Part 3 - D3 bar chart of total crashes per month*
 
 **Data**
 ---
